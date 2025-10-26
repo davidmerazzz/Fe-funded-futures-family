@@ -1,0 +1,125 @@
+/* Sidebar.css */
+
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    background-color: #393e46;
+    color: white;
+    transition: width 0.3s;
+    position: fixed;
+    overflow: visible;
+    z-index: 1111111111;
+    /* Ensure the button is visible */
+}
+
+.sidebar.collapsed {
+    width: 80px;
+    padding-left: 4px;
+}
+
+.sidebar .toggle-button {
+    position: absolute;
+    top: 10px;
+    right: -19px;
+    background-color: #393e46;
+    color: white;
+    border: none;
+    cursor: pointer;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: right 0.3s;
+    padding: 14px !important;
+}
+
+.sidebar.collapsed .toggle-button {
+    right: -20px;
+    /* Adjust the button position when collapsed */
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar ul li {
+    display: flex;
+    align-items: center;
+    padding: 10px 24px;
+    /* transition-delay: 1s; */
+}
+
+.sidebar ul li .icon {
+    margin-right: 10px;
+}
+
+.sidebar.collapsed .sidebar.collapsed ul li {
+    justify-content: center;
+}
+
+.sidebar.collapsed ul li .icon {
+    margin-right: 0;
+}
+
+.sidebar ul li.active {
+    position: relative;
+    background-color: #222831;
+    padding: 17px;
+    border-top-left-radius: 50px;
+    border-bottom-left-radius: 50px;
+    margin-left: 9px;
+    color: #13bee0;
+}
+
+li.active a span {
+    color: #13bee0;
+}
+
+.sidebar ul li a:hover, .sidebar ul li:hover i {
+    color: #13bee0 !important;
+}
+
+.sidebar ul li:hover i {
+    background: transparent !important;
+}
+
+button.btn.btn-gold span:hover {
+    color: #13bee0;
+}
+
+.sidebar ul li.active:after,
+.sidebar ul li.active:before {
+    content: "";
+    position: absolute;
+    right: 0;
+    height: 20px;
+    background: transparent;
+}
+
+.sidebar li.active:before {
+    top: -20px;
+    width: 15px;
+    border-bottom-right-radius: 20px;
+    box-shadow: 5px 5px 0 5px #222831;
+}
+
+.sidebar ul li.active:after {
+    bottom: -20px;
+    width: 20px;
+    border-top-right-radius: 20px;
+    box-shadow: 5px -5px 0 5px #222831;
+}
+
+li.active i:before {
+    /* background: #13bee0; */
+    padding: 10px;
+    border-radius: 50%;
+    margin-left: -10px;
+}
+
+.sidebar ul li.active a span {
+    top: 20px !important;
+}

@@ -1,0 +1,56 @@
+name: Deploy to Demo Stage
+on:
+  push:
+    branches:
+      - staging-demo
+
+permissions:
+  id-token: write
+  contents: read
+  pull-requests: read
+
+jobs:
+  STAGING:
+    name: Deploy
+    runs-on: ubuntu-latest
+    environment: staging
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configure AWS credentials
+        uses: aws-actions/configure-aws-credentials@v4
+        with:   
+          role-to-assume: ${{ secrets.AWS_IAM_ROLE }}
+          role-session-name: devops
+          aws-region: eu-north-1
+
+      - name: Login to Amazon ECR
+        id: login-ecr
+        uses: aws-actions/amazon-ecr-login@v2
+
+      - name: Set short commit hash
+        id: set-short-hash
+        run: echo "short_hash=$(git rev-parse --short HEAD)" >> $GITHUB_ENV
+
+      - name: Build, tag, and push image to Amazon ECR
+        id: build-image
+        env:
+          ECR_REGISTRY: ${{ steps.login-ecr.outputs.registry }}
+        run: |
+          docker build \
+            --build-arg NODE_ENV=staging \
+            --build-arg NEXT_PUBLIC_ENV=staging \
+            -t $ECR_REGISTRY/demo-stage-fe-funded-future-family:latest .
+          docker tag $ECR_REGISTRY/demo-stage-fe-funded-future-family:latest $ECR_REGISTRY/demo-stage-fe-funded-future-family:${{ env.short_hash }}
+          docker push $ECR_REGISTRY/demo-stage-fe-funded-future-family:latest
+          docker push $ECR_REGISTRY/demo-stage-fe-funded-future-family:${{ env.short_hash }}
+
+      - name: executing remote ssh commands using ssh key
+        uses: appleboy/ssh-action@v1.0.3
+        with:
+          host: ${{ vars.DEMO_STAGING_HOST }}
+          username: ${{ vars.USERNAME }}
+          key: ${{ secrets.DEMO_STAGING_KEY }}
+          port: 22
+          script: bash frontend-demo-staging.sh

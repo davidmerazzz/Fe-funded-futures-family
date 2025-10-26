@@ -1,0 +1,104 @@
+.card-box-container {
+  width: 290px !important;
+}
+
+.card-body {
+  margin: auto;
+  /* height: 150px; */
+  /* width: 240px; */
+}
+
+.btn > .btn-outline-danger {
+  border: 2px solid !important;
+}
+
+.checkoutFormBox .card-box-container,
+.checkoutFormBox .card-body {
+  width: 100% !important;
+  height: auto !important;
+}
+
+.add-card-popup {
+  position: absolute;
+  z-index: 11111;
+  background-color: white;
+}
+
+.card-img img {
+  height: 60px;
+  padding: 10px 0;
+}
+
+.remove-card {
+  position: absolute;
+  left: 9px;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  z-index: 11;
+  bottom: 5px;
+  color: springgreen;
+}
+
+.card {
+  position: relative !important;
+  border: none !important;
+  border-radius: 10px !important;
+  overflow: hidden;
+  height: 150px !important;
+  width: 100%;
+}
+
+.card:after {
+  content: "";
+  background: #0000005f;
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+.card .card-bg {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+}
+
+.card .card-num {
+  position: absolute;
+  color: white;
+  width: 100%;
+  left: 43px;
+  top: 89px;
+  z-index: 11;
+}
+
+.card .card-exp {
+  position: absolute;
+  color: white;
+  bottom: 10px;
+  right: 18px;
+  z-index: 11;
+}
+
+.card-img {
+  position: absolute;
+  filter: invert(5) brightness(28);
+  z-index: 11;
+}
+
+.card .card-chip {
+  position: absolute;
+  top: 29px;
+  width: 46px;
+  left: 14px;
+  z-index: 11;
+}
+
+@media (max-width: 768px) {
+  .billing-container-tc {
+    overflow-x: scroll;
+  }
+}

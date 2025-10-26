@@ -1,0 +1,65 @@
+.order-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 30px 0;
+    border-bottom: 1px solid #999;
+    color: white;
+}
+
+/* .order-left {
+    border-right: 2px solid #fff;
+} */
+.card-flex {
+    display: flex;
+}
+.trading-agreement-container{
+    display: flex;
+    flex-flow: column;
+}
+.trading-agreement-container span{
+    margin-left: 10px;
+}
+
+.css-qbdosj-Input {
+    height: 40px;
+}
+
+.trading-agreement-container span, .acc-dropdown-popup-list div, .order-right{
+    color: white;
+}
+
+.acc-dropdown-popup-list{
+    background: #444;
+}
+
+.acc-dropdown-popup-list .display-brand img, .acc-dropdown-box img{
+    filter: brightness(0) invert(1);
+}
+
+.acc-dropdown-popup-list {
+    background: #444;
+    overflow: hidden;
+    border-left: 2px solid #ffffff94;
+    border-right: 2px solid  #ffffff94;
+    border-bottom: 2px solid #ffffff94;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+.order-left .acc-dropdown-box{
+    height: 37px !important;
+}
+
+.order-left .acc-dropdown-box .card-last, .order-left .acc-dropdown-box .card-exp {
+    color: white !important;
+}
+
+.order-left .acc-dropdown-popup-list {
+    top: 38px !important;
+}
+
+.order-left input[type="text"]:valid, .order-left input[type="text"], .order-left input[type=date], .order-left input[type=date]:focus {
+    color: #2c2c34 !important;
+    background: white !important;
+}

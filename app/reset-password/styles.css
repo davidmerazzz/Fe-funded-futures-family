@@ -1,0 +1,76 @@
+p.password-match {
+    font-size: 13px;
+    color: red;
+}
+
+.or-container {
+    position: relative;
+}
+
+.or-line,
+.or-text {
+    color: #777;
+}
+
+.or-line {
+    position: absolute;
+    top: -2px;
+    width: 100%;
+    z-index: -1;
+}
+
+.or-text {
+    text-align: center;
+    /* background-color: white; */
+    width: 128px;
+    margin: auto;
+}
+
+.text-title {
+    margin-top: -20px;
+}
+
+.outer-link {
+    display: block;
+}
+
+.remember-me-section {
+    display: flex;
+    justify-content: space-between;
+}
+
+input#checkbox {
+    margin-right: 10px;
+}
+
+a.green {
+    color: #888;
+}
+
+.social-btns button {
+    border: 1px solid #0B5EFF !important;
+}
+
+.auth-btn {
+    background-color: #0B5EFF;
+}
+
+.login-img {
+    height: 700px;
+    width: 100%;
+}
+
+
+.form-container {
+    margin: auto;
+}
+
+@media(max-width: 768px) {
+    .reset-container {
+        position: absolute;
+        background-color: #222222a9;
+        padding: 20px;
+        top: 0;
+        bottom: 0;
+    }
+}

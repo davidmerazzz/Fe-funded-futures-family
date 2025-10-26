@@ -1,0 +1,44 @@
+input[type="text"], input[type="text"]:focus, input[type="email"], input[type="email"]:focus, input[type="password"], input[type="password"]:focus {
+    background: transparent;
+    outline-width: 0;
+    height: 44px;
+}
+
+.img-upload, .img-upload img {
+    text-align: center;
+    height: 100px;
+    width: 100px !important;
+    background: #ccc;
+    margin-bottom: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+    position: relatve;
+    margin: auto;
+}
+.upload-avatar {
+    position: absolute;
+    top: 144px;
+    z-index: 1111111111111111;
+    margin-left: 87px;
+}
+.fa-camera-retro:before {
+    content: "\f083";
+    font-size: 69px;
+    position: absolute;
+    left: -83px;
+    top: 8px;
+    color: #00000000 !important;
+}
+.mobile-pronoun-box{
+    margin-top: 0px;
+}
+
+@media(max-width: 768px){
+    .mobile-pronoun-box{
+        margin-top: 20px;
+    }
+    .dash-right-profile{
+        background-color: #222222a9;
+        padding: 20px;
+    }
+}

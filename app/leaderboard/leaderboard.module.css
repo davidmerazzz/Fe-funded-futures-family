@@ -1,0 +1,49 @@
+/* .leadershipContainer {
+    background: red;
+} */
+
+.leadershipBox {
+    background: #1C2026;
+    padding: 19px;
+    border-radius: 15px;
+    background-color: rgb(28, 32, 38);
+    box-shadow: rgb(21, 24, 29) 10px 10px 10px;
+    color: white;
+    min-width: 20rem;
+    min-height: 20rem;
+    width: 90%;
+}
+
+.rowBox {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    transform: skewX(19deg);
+    box-shadow: 0px 0px 5px 0px #444;
+}
+
+.col{
+    text-align: center;
+    transform: skewX(-20deg);
+    align-self: center;
+}
+
+.col1 {
+    flex: 0 0 10%;
+    /* 20% width */
+}
+
+.col2 {
+    flex: 0 0 20%;
+    /* 50% width */
+}
+
+.col3 {
+    flex: 0 0 40%;
+    /* 30% width */
+}
+
+.col4 {
+    flex: 0 0 30%;
+    /* 30% width */
+}

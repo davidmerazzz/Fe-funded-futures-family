@@ -1,0 +1,51 @@
+.row {
+    margin-left: -0.5rem;
+    margin-right: -0.5rem;
+}
+
+.col-md-3 {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+}
+
+.price-container-right{
+    text-align: right;
+}
+.price-container-right .table-rows {
+    padding-right: 0;
+}
+.price-container {
+    border: 1px solid #333;
+    padding: 0;
+    text-align: left;
+    font-size: 22px;
+    vertical-align: bottom;
+}
+.table-rows{
+    padding: 10px 20px;
+}
+.price.table-rows {
+    height: 100px;
+}
+.table-rows.odd{
+    background-color: white;
+}
+.table-rows.even{
+    background-color: #eee;
+}
+.currency{
+    top: 1px;
+    margin-left: 10px;
+}
+.price-btn {
+    width: 100%;
+    border-radius: 0;
+}
+
+.mx-auto-price {
+    display: flex;
+    justify-content: center;
+    border: 1px solid #eee;
+    padding: 50px 0;
+    box-shadow: 1px 1px 8px #ccc;
+}

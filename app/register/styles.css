@@ -1,0 +1,67 @@
+.right-form-col {
+    /* background: #222831; */
+    background: #1c2026d4;
+    padding: 10px;
+    border-radius: 15px;
+    box-shadow: 10px 10px 10px #15181d;
+    color: #fff;
+    min-width: 20rem;
+    min-height: 20rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+@media(max-width:768px) {
+    .right-form-col {
+        background: #222831;
+        /* background: transparent; */
+    }
+}
+
+p.password-match {
+    font-size: 13px;
+    color: red;
+}
+
+.or-container {
+    position: relative;
+}
+
+.or-line,
+.or-text {
+    color: #777;
+}
+
+.or-line {
+    position: absolute;
+    top: -2px;
+    width: 100%;
+    z-index: -1;
+}
+
+.or-text {
+    text-align: center;
+    /* background-color: white; */
+    width: 128px;
+    margin: auto;
+}
+
+.outer-link {
+    display: block;
+}
+
+.social-btns button {
+    border: 1px solid #0B5EFF !important;
+}
+
+.auth-btn {
+    background-color: #0B5EFF;
+    padding: 10px;
+    width: 30%;
+}
+
+.register-img {
+    height: 700px;
+    width: 100%;
+}

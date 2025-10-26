@@ -1,0 +1,11 @@
+.announcement-box {
+    background: #1C2026;
+    padding: 19px;
+    border-radius: 15px;
+    background-color: rgb(28, 32, 38);
+    box-shadow: rgb(21, 24, 29) 10px 10px 10px;
+    color: white;
+    min-width: 20rem;
+    min-height: 20rem;
+    width: 90%;
+}
